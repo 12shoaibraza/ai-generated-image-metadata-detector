@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-generated-image-metadata-detector"
+version = "0.1.0"
+description = "Look for the metadata traces AI image tools leave behind: Stable Diffusion and ComfyUI text chunks, IPTC digital source type and C2PA Content Credentials."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["deepfake-detection", "ai-generated-image", "c2pa", "content-credentials", "image-forensics", "metadata", "synthetic-media"]
+
+[project.scripts]
+ai-meta = "ai_meta.__main__:main"
+
+[tool.setuptools]
+packages = ["ai_meta"]
